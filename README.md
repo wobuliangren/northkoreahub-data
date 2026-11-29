@@ -52,3 +52,8 @@ answers always carry the latest verified data and last-verified dates. See
 North Korea Hub. "DPRK Access by Nationality & Rule Change Log."
 https://northkoreahub.com — dataset last verified 2026-11-23 (each record
 carries its own last-verified date; see the data files).
+
+## Directory listings
+
+- Glama: https://glama.ai/mcp/servers/wobuliangren/northkoreahub-data
+- Official MCP Registry: `io.github.wobuliangren/northkoreahub` (PyPI: `northkoreahub-mcp`)
