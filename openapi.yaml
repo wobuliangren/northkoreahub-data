@@ -1,0 +1,151 @@
+openapi: 3.0.3
+info:
+  title: North Korea Hub — DPRK Access & Visa Rules API
+  description: >-
+    Who can visit North Korea (DPRK), by nationality: tourist-visa
+    availability, access status and the verified rule-change log since 2017.
+    Every rule is verified against at least two independent sources (or one
+    primary official source where the fact is the text of a rule itself) and
+    the dataset is monitored daily. Maintained by North Korea Hub
+    (https://northkoreahub.com/about/method/).
+  version: 1.0.0
+  contact:
+    name: North Korea Hub
+    url: https://northkoreahub.com/
+    email: hello@northkoreahub.com
+  license:
+    name: CC BY 4.0
+    url: https://creativecommons.org/licenses/by/4.0/
+servers:
+  - url: https://northkoreahub.com
+    description: Production
+tags:
+  - name: access
+    description: Current access status by nationality
+  - name: changes
+    description: Rule-change history
+paths:
+  /api/v1/access.json:
+    get:
+      tags: [access]
+      operationId: getAccessStatus
+      summary: Current DPRK tourist-access status by nationality
+      description: >-
+        Returns the full access table: one entry per nationality group with
+        its current status, a plain-language summary, the legal/operational
+        basis, the sources the entry was verified against, and the date it
+        was last verified.
+      responses:
+        '200':
+          description: Access table
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/AccessTable'
+  /api/v1/changes.json:
+    get:
+      tags: [changes]
+      operationId: listChanges
+      summary: DPRK access and rules change log (2017–present)
+      description: >-
+        Returns the dated change log of North Korea access rules: visa
+        policy changes, border and transport openings and suspensions, and
+        sanctions-relevant access changes, each with sources.
+      responses:
+        '200':
+          description: Change log
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ChangeLog'
+components:
+  schemas:
+    Source:
+      type: object
+      properties:
+        name:
+          type: string
+          description: Source publication or institution name
+        url:
+          type: string
+          format: uri
+      required: [name, url]
+    AccessEntry:
+      type: object
+      properties:
+        nationality:
+          type: string
+          example: Russia
+        status:
+          type: string
+          enum: [restricted, suspended, banned]
+          description: >-
+            restricted = entry possible under limited arrangements;
+            suspended = previously possible, currently paused;
+            banned = barred by the DPRK or by the traveller's own government.
+        summary:
+          type: string
+        basis:
+          type: string
+          description: Legal or operational basis for the status
+        sources:
+          type: array
+          items:
+            $ref: '#/components/schemas/Source'
+        last_verified:
+          type: string
+          format: date
+      required: [nationality, status, summary, basis, sources, last_verified]
+    AccessTable:
+      type: object
+      properties:
+        dataset:
+          type: string
+        site:
+          type: string
+          format: uri
+        method:
+          type: string
+        status_key:
+          type: object
+          additionalProperties:
+            type: string
+        last_verified:
+          type: string
+          format: date
+        entries:
+          type: array
+          items:
+            $ref: '#/components/schemas/AccessEntry'
+      required: [dataset, entries, last_verified]
+    ChangeEntry:
+      type: object
+      properties:
+        date:
+          type: string
+          format: date
+        title:
+          type: string
+        detail:
+          type: string
+        sources:
+          type: array
+          items:
+            $ref: '#/components/schemas/Source'
+      required: [date, title, detail, sources]
+    ChangeLog:
+      type: object
+      properties:
+        dataset:
+          type: string
+        site:
+          type: string
+          format: uri
+        last_verified:
+          type: string
+          format: date
+        entries:
+          type: array
+          items:
+            $ref: '#/components/schemas/ChangeEntry'
+      required: [dataset, entries, last_verified]
