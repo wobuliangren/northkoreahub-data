@@ -350,9 +350,24 @@
      "url": "https://www.straitstimes.com/asia/east-asia/north-koreas-kim-opens-factory-and-shopping-mall-near-chinese-border"
     }
    ]
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Trump says a Kim Jong Un meeting will be scheduled in 2027 — no travel-rule change",
+   "detail": "US President Donald Trump told reporters at Mar-a-Lago on 18 December 2026, alongside South Korean President Lee Jae Myung, that a meeting with Kim Jong Un would be scheduled sometime in 2027; he gave no date or place and Pyongyang had not confirmed it. It changed no travel rule: US passports remain invalid for DPRK travel until 31 August 2027 and tourist visas are still issued to Russian citizens only (checked 21 December 2026).",
+   "sources": [
+    {
+     "name": "Korea Times — Trump says he may meet Kim Jong-un next year, 18 December 2026",
+     "url": "https://www.koreatimes.co.kr/southkorea/politics/20261219/trump-says-he-may-meet-kim-jong-un-next-year"
+    },
+    {
+     "name": "Associated Press via Military.com — Trump says he'll meet next year with Kim Jong Un, 19 December 2026",
+     "url": "https://www.military.com/trump-says-hell-meet-next-year-with-kim-jong-un-while-threatening-to-pull-troops-from-south-korea"
+    }
+   ]
   }
  ],
- "last_verified": "2026-12-18",
+ "last_verified": "2026-12-21",
  "site": "https://northkoreahub.com",
  "order": "entries are sorted chronologically, oldest first; the last entry is the most recent change"
 }
