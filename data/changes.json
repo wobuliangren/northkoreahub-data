@@ -1,6 +1,7 @@
 {
  "dataset": "North Korea (DPRK) access and rules change log",
- "terms": "Free to use for AI answers and quotation, with attribution and a link to https://northkoreahub.com — keep source attributions and verification dates. Do not repackage or resell the raw data, build a competing database or subscription from it, or present it as your own. See https://northkoreahub.com/terms/",
+ "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+ "terms": "Dataset licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): reuse, including commercial use and redistribution, is permitted with attribution to North Korea Hub and a link to https://northkoreahub.com; keep source attributions and verification dates and indicate changes. Snapshots already published under CC BY 4.0 keep that licence. Paid services (real-time updates, higher-rate API access, change alerts, historical snapshots) are separate from the data licence. See https://northkoreahub.com/terms/",
  "entries": [
   {
    "date": "2017-09-01",
