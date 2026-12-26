@@ -4,6 +4,7 @@
  "terms": "Dataset licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): reuse, including commercial use and redistribution, is permitted with attribution to North Korea Hub and a link to https://northkoreahub.com; keep source attributions and verification dates and indicate changes. Snapshots already published under CC BY 4.0 keep that licence. Paid services (real-time updates, higher-rate API access, change alerts, historical snapshots) are separate from the data licence. See https://northkoreahub.com/terms/",
  "entries": [
   {
+   "id": "chg-2017-09-01-us-passport-invalid",
    "date": "2017-09-01",
    "detail": "The US State Department declared all US passports invalid for travel to, in, or through the DPRK unless specially validated. The restriction has been renewed every year since.",
    "sources": [
@@ -15,6 +16,7 @@
    "title": "US passports declared invalid for North Korea travel"
   },
   {
+   "id": "chg-2017-09-28-malaysia-travel-ban",
    "date": "2017-09-28",
    "detail": "Malaysia's Foreign Ministry banned all Malaysians from travelling to the DPRK until further notice, citing tensions on the Korean Peninsula. The ban remains in force.",
    "sources": [
@@ -30,6 +32,7 @@
    "title": "Malaysia bans its citizens from travelling to North Korea"
   },
   {
+   "id": "chg-2020-01-border-closure-covid19",
    "date": "2020-01",
    "detail": "The DPRK sealed its borders in January 2020, suspending all foreign tourism. The closure lasted, with narrow exceptions, for more than five years.",
    "sources": [
@@ -45,6 +48,7 @@
    "title": "North Korea closes its borders over COVID-19"
   },
   {
+   "id": "chg-2024-02-russian-groups-admitted",
    "date": "2024-02",
    "detail": "As an exception to the closure, the DPRK began admitting tourists holding Russian citizenship, starting with group tours in February 2024. Russians remain the only nationality issued tourist visas.",
    "sources": [
@@ -60,6 +64,7 @@
    "title": "Russian tourist groups admitted — first tourists since 2020"
   },
   {
+   "id": "chg-2025-02-20-rason-opens-western",
    "date": "2025-02-20",
    "detail": "The Rason Special Economic Zone in the northeast admitted Western tour groups (via Koryo Tours and Young Pioneer Tours) — the first non-Russian, non-Chinese tourists since 2020. US, South Korean and Japanese nationals were excluded.",
    "sources": [
@@ -75,6 +80,7 @@
    "title": "Rason SEZ opens to Western tourists"
   },
   {
+   "id": "chg-2025-03-05-rason-suspended",
    "date": "2025-03-05",
    "detail": "DPRK authorities suspended access for all foreign nationals except Russians, with no official explanation. Tourism to Rason has not resumed.",
    "sources": [
@@ -90,6 +96,7 @@
    "title": "Rason access suspended again after less than three weeks"
   },
   {
+   "id": "chg-2025-04-06-pyongyang-marathon-foreign-runners",
    "date": "2025-04-06",
    "detail": "About 200 foreign amateurs from some 46 countries ran the Pyongyang Marathon as an invited sporting delegation arranged with Koryo Tours — the first foreign participation in six years. Participants entered as athletes on special visas, not as tourists.",
    "sources": [
@@ -105,6 +112,7 @@
    "title": "Pyongyang Marathon runs with foreign amateur runners"
   },
   {
+   "id": "chg-2025-07-01-wonsan-kalma-opens",
    "date": "2025-07-01",
    "detail": "The Wonsan-Kalma Coastal Tourist Area on the Kalma Peninsula opened to visitors on 1 July 2025, a week after an opening ceremony attended by Kim Jong Un and the Russian ambassador. Initial visitors were domestic tourists.",
    "sources": [
@@ -120,6 +128,7 @@
    "title": "Wonsan-Kalma resort opens"
   },
   {
+   "id": "chg-2025-07-18-wonsan-kalma-foreign-suspended",
    "date": "2025-07-18",
    "detail": "Authorities announced the resort would no longer accept foreign tourists, without giving a reason. Russian group tours were the exception: they visited repeatedly in July 2025, and Russian operators sold Wonsan packages from August 2025.",
    "sources": [
@@ -135,6 +144,7 @@
    "title": "Wonsan-Kalma stops accepting foreign tourists — Russians excepted"
   },
   {
+   "id": "chg-2025-07-27-moscow-pyongyang-flights-resume",
    "date": "2025-07-27",
    "detail": "Russia's Nordwind Airlines opened a Moscow–Pyongyang service, initially about monthly — the first direct commercial air link between the two capitals in about three decades.",
    "sources": [
@@ -150,6 +160,7 @@
    "title": "Direct Moscow–Pyongyang flights resume"
   },
   {
+   "id": "chg-2026-03-09-marathon-cancelled",
    "date": "2026-03-09",
    "detail": "The 2026 Pyongyang International Marathon, planned for 5 April 2026, was cancelled on the decision of the DPRK Athletics Association, with no reason given. Registered runners were offered refunds. The next edition is planned for October 2027.",
    "sources": [
@@ -169,6 +180,7 @@
    "title": "2026 Pyongyang Marathon cancelled"
   },
   {
+   "id": "chg-2026-03-12-beijing-pyongyang-trains-resume",
    "date": "2026-03-12",
    "detail": "International passenger trains between Beijing and Pyongyang resumed on 12 March 2026, running four times a week via Dandong–Sinuiju, with daily Dandong–Pyongyang services. The trains carry officials and visa holders; tourist visas are still not issued to Chinese citizens.",
    "sources": [
@@ -184,6 +196,7 @@
    "title": "Beijing–Pyongyang passenger trains resume after six years"
   },
   {
+   "id": "chg-2026-03-30-air-china-flights-resume",
    "date": "2026-03-30",
    "detail": "Air China restarted weekly Beijing–Pyongyang flights (CA121/CA122, Mondays) on 30 March 2026, six years after suspension. Air Koryo continues to serve Beijing, Shenyang and Vladivostok.",
    "sources": [
@@ -199,6 +212,7 @@
    "title": "Air China resumes Beijing–Pyongyang flights"
   },
   {
+   "id": "chg-2026-07-02-us-passport-restriction-extended",
    "date": "2026-07-02",
    "detail": "Secretary of State Marco Rubio signed the annual extension of the DPRK passport restriction on 2 July 2026 (Public Notice 13073, published in the Federal Register on 20 July 2026), effective 1 September 2026 through 31 August 2027.",
    "sources": [
@@ -214,6 +228,7 @@
    "title": "US extends passport restriction to 31 August 2027"
   },
   {
+   "id": "chg-2026-09-07-tumen-road-bridge-inaugurated",
    "date": "2026-09-07",
    "detail": "The first road bridge between Russia and the DPRK — about 1 km across the Tumen River between Khasan and the Tumangang/Rason area — was inaugurated on 7 September 2026. Construction began in April 2025 under the June 2024 Putin–Kim agreement; it supplements the 1959 railway bridge.",
    "sources": [
@@ -229,6 +244,7 @@
    "title": "Russia–North Korea road bridge over the Tumen River inaugurated"
   },
   {
+   "id": "chg-2026-10-15-yalu-bridge-opens",
    "date": "2026-10-15",
    "detail": "China's second bridge to Sinuiju — completed in 2014 but idle for over a decade while the North Korean-side access roads and customs facilities were unfinished — opened to traffic on 15 October 2026, adding freight capacity on the corridor that carries most China–DPRK trade.",
    "sources": [
@@ -244,6 +260,7 @@
    "title": "New Yalu River Bridge (Dandong–Sinuiju) opens to traffic"
   },
   {
+   "id": "chg-2026-11-17-samjiyon-inspection",
    "date": "2026-11-17",
    "title": "Kim Jong Un inspects Samjiyon tourism construction — no opening announced",
    "detail": "KCNA reported on 17 November 2026 that Kim Jong Un had inspected tourism construction at Samjiyon on 15–16 November: the Mount Phothae ski resort (built, unopened), a second resort under construction, Samjiyon Airport's expansion (runway extension ordered to ICAO standards) and works at the Mount Paektu summit. No opening date was announced and foreign access is unchanged: no operator sells Samjiyon and no nationality is admitted there as a tourist.",
@@ -259,6 +276,7 @@
    ]
   },
   {
+   "id": "chg-2026-11-26-moscow-wonsan-flights-agenda",
    "date": "2026-11-26",
    "title": "Moscow–Wonsan direct flights put on Russia–DPRK commission agenda — no decision",
    "detail": "TASS reported on 26 November 2026 that Russia and North Korea are discussing a direct flight between Moscow and Wonsan: Russia's Natural Resources Ministry said a Moscow–Wonsan flight option 'is now being discussed' and is 'one of the topics of the intergovernmental commission'. NK News reported the same on 27 November 2026. No airline, timetable, frequency or start date was named, and there is no official confirmation from Pyongyang. The idea is not new — Minister Kozlov first raised it in July 2025 — but this is the first time it is a formal commission agenda item. No change to who can visit: tourist visas are still issued to Russian citizens only.",
@@ -274,6 +292,7 @@
    ]
   },
   {
+   "id": "chg-2026-12-01-kim-china-state-visit",
    "date": "2026-12-01",
    "title": "Kim Jong Un's state visit to China ends — no joint statement, no visa change",
    "detail": "Kim Jong Un's state visit to China (1–3 December 2026) ended on 3 December 2026 with no joint statement and no signed agreement. The 1 December talks named tourism as a field for cooperation; the 2 December tea at Zhongnanhai produced 'new, important consensuses' on high-level exchanges, practical cooperation and people-to-people exchanges — with no measure, date or visa announcement. On 3 December Kim toured Tianjin (Planning Exhibition Hall, Ancient Culture Street, Haihe Dairy smart factory and Tianjin Port) with Wang Huning, then left by special train; he crossed the border back into North Korea at dawn on 4 December 2026, saying the trip had advanced relations to a 'new higher stage' (KCNA, via Reuters, 4 December 2026). No change to who can visit: tourist visas are still issued to Russian citizens only.",
@@ -293,6 +312,7 @@
    ]
   },
   {
+   "id": "chg-2026-12-02-rason-vladivostok-bus-prepared",
    "date": "2026-12-02",
    "title": "Rason–Vladivostok bus prepared across the new Tumen River road bridge — two dates",
    "detail": "North Korea has ordered preparations for a Rason–Vladivostok bus across the Yakov Novichenko Bridge finished by early December 2026, with a trial run in late December 2026 (Daily NK, single source: an internal directive from the Cabinet's Ministry of Land and Marine Transport, the Ministry of External Economic Relations and the National Intelligence Agency). The route is about 327 km (Daily NK) or 322.7 km (Radio Free Asia, citing the Transport Ministry filings), about 6 hours 45 minutes, up to 14 round trips a day. The Russian side, at the 13th intergovernmental commission on 27 November 2026, said passenger service may not begin until the first half of 2027, once passenger processing facilities are finished. No tickets are on sale and no visa rule has changed: the buses would carry Russian citizens on organised tours.",
@@ -308,6 +328,7 @@
    ]
   },
   {
+   "id": "chg-2026-12-04-samjiyon-airport-satellite",
    "date": "2026-12-04",
    "title": "RFA satellite analysis: Samjiyon Airport runway expansion under way; ski resort opening planned this winter",
    "detail": "Radio Free Asia reported on 4 December 2026 that its analysis of Planet Labs satellite imagery from 30 October 2026 shows construction under way at Samjiyon Airport — the runway being expanded, a larger passenger terminal in the central section, and a railway station being built directly in front of the terminal, with a tourist railway to the ski resorts and accommodation. Satellite imagery analyst Bruce Songhak Chung told RFA the airport and station are being developed into an integrated transport hub. NK Pro reports the Mount Phothae ski resort opening is planned for sometime this winter. No opening date has been announced for any of the facilities, and no change to who can visit: tourist visas are still issued to Russian citizens only, and no operator sells Samjiyon departures.",
@@ -323,6 +344,7 @@
    ]
   },
   {
+   "id": "chg-2026-12-11-masikryong-ambassador-visit",
    "date": "2026-12-11",
    "title": "China's ambassador tours Masikryong and calls for winter-tourism cooperation — no Chinese tourist access announced",
    "detail": "Wang Yajun, China's ambassador to North Korea, toured Masikryong Ski Resort in Kangwon Province on 11 December 2026 and urged China and North Korea to cooperate on winter sports and expand personnel exchanges, the Chinese Embassy in Pyongyang said on 14 December 2026 (Yonhap and News1). The embassy's WeChat post called Masikryong a cornerstone of North Korea's eastern tourism belt. No date, quota, visa measure or Chinese tour departure was announced: as of 18 December 2026 tourist visas are still issued to Russian citizens only.",
@@ -338,6 +360,7 @@
    ]
   },
   {
+   "id": "chg-2026-12-15-hadan-leisure-complex-opens",
    "date": "2026-12-15",
    "title": "Hadan Leisure Complex opens in Sinuiju — residents' facility, no visitor access announced",
    "detail": "The Hadan Leisure Complex and the Sinuiju City Combined Vegetable Processing Factory opened on Wihwa Island in Sinuiju on 15 December 2026, with Kim Jong Un attending, KCNA reported on 16 December 2026 (via Yonhap and Reuters). Photographs showed a shopping mall and a library inside the complex, presented as a facility for Sinuiju residents. Wihwa Island was hit hard by floods in July 2024 and gained the Sinuiju Combined Greenhouse Farm on 1 February 2026. No foreign-visitor access was announced and no operator lists Sinuiju departures: tourist visas are still issued to Russian citizens only.",
@@ -353,6 +376,7 @@
    ]
   },
   {
+   "id": "chg-2026-12-18-trump-kim-meeting-2027",
    "date": "2026-12-18",
    "title": "Trump says a Kim Jong Un meeting will be scheduled in 2027 — no travel-rule change",
    "detail": "US President Donald Trump told reporters at Mar-a-Lago on 18 December 2026, alongside South Korean President Lee Jae Myung, that a meeting with Kim Jong Un would be scheduled sometime in 2027; he gave no date or place and Pyongyang had not confirmed it. It changed no travel rule: US passports remain invalid for DPRK travel until 31 August 2027 and tourist visas are still issued to Russian citizens only (checked 21 December 2026).",
