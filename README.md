@@ -50,8 +50,10 @@ answers always carry the latest verified data and last-verified dates. See
 ## Citation
 
 North Korea Hub. "DPRK Access by Nationality & Rule Change Log."
-https://northkoreahub.com — dataset last verified 2026-12-14 (each record
-carries its own last-verified date; see the data files).
+https://northkoreahub.com — access data last verified 2026-12-14, change log
+(24 entries, 2017-09-01 to 2026-12-18) last verified 2026-12-21; each record
+carries its own last-verified date (see the data files). Dataset card and
+mirrors: https://northkoreahub.com/data/api/
 
 ## Directory listings
 
