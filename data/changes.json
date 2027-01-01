@@ -422,9 +422,25 @@
           "url": "https://public-inspection.federalregister.gov/2026-14601.pdf"
         }
       ]
+    },
+    {
+      "id": "chg-2027-01-01-january-status-check",
+      "date": "2027-01-01",
+      "title": "January 2027 status check: North Korea still closed to international tourism except Russians — rules unchanged",
+      "detail": "Young Pioneer Tours updated its status page for January 2027: as of 1 January 2027 North Korea remains officially closed to international tourism, with the sole exception of Russian nationals permitted to visit under limited arrangements, and no official announcements or timelines have been released for reopening to other nationalities. This matches Korea Konsult's position and UK FCDO travel advice (version of 10 December 2025). The rules are unchanged: tourist visas are still issued to Russian citizens only and US passports remain invalid for DPRK travel to 31 August 2027 (checked 1 January 2027).",
+      "sources": [
+        {
+          "name": "Young Pioneer Tours — When will North Korea open for tourism? January 2027 update (as of 1 January 2027)",
+          "url": "https://www.youngpioneertours.com/north-korea-open-for-tourism/"
+        },
+        {
+          "name": "UK Foreign, Commonwealth & Development Office — North Korea travel advice",
+          "url": "https://www.gov.uk/foreign-travel-advice/north-korea/print"
+        }
+      ]
     }
   ],
-  "last_verified": "2026-12-30",
+  "last_verified": "2027-01-01",
   "site": "https://northkoreahub.com",
   "order": "entries are sorted chronologically, oldest first; the last entry is the most recent change"
 }
